@@ -16,5 +16,6 @@ LeetCode organizes challenges into three levels of difficulty. Here are my curre
 | :--- | :--- | :---: | :---: | :---: |
 | 001 | Two Sum | 🟢 Easy | [Read](./1%20-%20Two%20Sum/description.md) | [Python](./1%20-%20Two%20Sum/solution.py) |
 | 002 | Add Two Numbers | 🟡 Medium | [Read](./2%20-%20Add%20Two%20Numbers/description.md) | [Python](./2%20-%20Add%20Two%20Numbers/solution.py) |
+| 003 | Longest Substring Without Repeating Characters | 🟡 Medium | [Read](./3%20-%20Longest%20Substring%20Without%20Repeating%20Characters/description.md) | [Python](./3%20-%20Longest%20Substring%20Without%20Repeating%20Characters/solution.py) |
 
 ---
