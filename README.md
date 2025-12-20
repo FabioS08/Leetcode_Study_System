@@ -12,7 +12,7 @@ LeetCode organizes challenges into three levels of difficulty. Here are my curre
 
 ## 🚀 Solved Problems
 
-| # | Problem | Difficulty | Description | Solution |
+| ID | Problem | Difficulty | Description | Solution |
 | :--- | :--- | :---: | :---: | :---: |
 | 001 | Two Sum | 🟢 Easy | [Read](./1%20-%20Two%20Sum/description.md) | [Python](./1%20-%20Two%20Sum/solution.py) |
 | 002 | Add Two Numbers | 🟡 Medium | [Read](./2%20-%20Add%20Two%20Numbers/description.md) | [Python](./2%20-%20Add%20Two%20Numbers/solution.py) |
