@@ -45,9 +45,6 @@ def lengthOfLongestSubstring(self, s):
         #   - The maximum length reached
         #   - The starting point of the sliding window
 
-        if len(s) == 1:
-            return 1
-
         lastSeen = {}
         maxLen = 0
         left = 0
