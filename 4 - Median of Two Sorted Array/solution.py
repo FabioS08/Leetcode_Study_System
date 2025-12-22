@@ -1,3 +1,13 @@
+# The intuition here is:
+#
+#   - The Median is the value that divides in two halfs the merged array
+#   - Since the two array are sorted take halfs of the elements from both of them 
+#     (i.e. cut the arrays in such a way to have leftElemens1 + leftElements2 = half)
+#   - Given the sorting nature of the data, we have just to verify that L1 < R2 and 
+#     L2 < R1 - If this happens then we have all the elements smaller than the right 
+#     part on the left chunk and we can compute the median 
+#   - The median is max(L1, L2) if total is ODD, otherwise [max(L1, L2) + min(R1, R2)]/2
+
 class Solution(object):
 
     def findMedianSortedArrays(self, nums1, nums2):
@@ -43,7 +53,7 @@ class Solution(object):
             # Cut in nums1 is too far right -> move left
             if L1 > R2:
                 hi = i - 1
-                
+
             # Cut in nums1 is too far left -> move right
             else:
                 lo = i + 1
