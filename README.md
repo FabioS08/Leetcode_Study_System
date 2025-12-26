@@ -5,7 +5,7 @@ In this repository, I document my solutions to [LeetCode](https://leetcode.com/)
 LeetCode organizes challenges into three levels of difficulty. Here are my current stats:
 
 - **🟢 Easy**: 1
-- **🟡 Medium**: 2
+- **🟡 Medium**: 3
 - **🔴 Hard**: 1
 
 ---
