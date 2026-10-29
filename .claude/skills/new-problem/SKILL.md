@@ -24,14 +24,14 @@ inventing one.
 
 ## 2. Create the folder
 
-Folder name: `<id> - <title>` at the repo root (e.g. `6 - Zigzag Conversion`). Remove characters Windows forbids
-in paths (`\ / : * ? " < > |`). If the folder already exists, do not overwrite anything - tell the user and stop
-after step 4.
+Folder name: `<id> - <title>` inside `Solved Problems/` (e.g. `Solved Problems/6 - Zigzag Conversion`). Remove
+characters Windows forbids in paths (`\ / : * ? " < > |`). If the folder already exists, do not overwrite
+anything - tell the user and stop after step 4.
 
 ## 3. Write `description.md`
 
-Convert `content_html` to Markdown in exactly this house style (see `3 - Longest Substring Without Repeating
-Characters/description.md`):
+Convert `content_html` to Markdown in exactly this house style (see `Solved Problems/3 - Longest Substring Without
+Repeating Characters/description.md`):
 
 ```markdown
 # <id>. <title>
@@ -100,7 +100,7 @@ python scripts/tracker.py add <id> --folder "<folder name>" --pattern "<pattern>
 python scripts/tracker.py readme
 ```
 
-`add` marks the problem **In Progress** (creating the row from LeetCode data if it is not one of the seeded
+`--folder` is the folder name only, without `Solved Problems/`. `add` marks the problem **In Progress** (creating the row from LeetCode data if it is not one of the seeded
 problems); `readme` rebuilds README.md stats and table from the problem folders.
 
 ## 6. Report

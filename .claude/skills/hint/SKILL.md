@@ -14,7 +14,7 @@ that gives the answer away wastes the problem. Give the smallest nudge that gets
 ## 1. Gather context
 
 - **Problem:** the ID in the arguments. Otherwise use the folder of the file open in the IDE. Otherwise ask.
-  Read `<id> - <Title>/description.md`. If the folder doesn't exist, run
+  Read `Solved Problems/<id> - <Title>/description.md`. If the folder doesn't exist, run
   `python scripts/fetch_problem.py <id>` and read `content_html`.
 - **Their attempt:** read `solution.py` in that folder. Treat code that is only the `pass` stub as no attempt.
 - **Their idea:** the rest of the arguments or the message. If they gave no idea and have no code, ask one
