@@ -5,7 +5,7 @@ import argparse
 import json
 
 
-def build_parser():
+def build_parser() -> argparse.ArgumentParser:
 
     '''
     Command-line parser of the problem fetcher.
@@ -22,7 +22,7 @@ def build_parser():
     return parser
 
 
-def main():
+def main() -> None:
 
     '''
     Print the problem named on the command line as JSON.

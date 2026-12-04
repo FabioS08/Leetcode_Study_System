@@ -3,10 +3,11 @@ from commands.progress import add_problem, review_problem, solve_problem
 from commands.planning import list_due, suggest_next
 from commands.readme import generate_readme
 from utils.console import configure_stdout
+from typing import Any
 import argparse
 
 
-def main():
+def main() -> None:
 
     '''
     Parse the command line and run the chosen command.
@@ -19,7 +20,7 @@ def main():
     command(**args)
 
 
-def _add_add_parser(sub):
+def _add_add_parser(sub: Any) -> None:
 
     '''
     The add subcommand.
@@ -39,7 +40,7 @@ def _add_add_parser(sub):
     p.set_defaults(func = add_problem)
 
 
-def _add_progress_arguments(p):
+def _add_progress_arguments(p: argparse.ArgumentParser) -> None:
 
     '''
     Arguments shared by solve and review.
@@ -59,7 +60,7 @@ def _add_progress_arguments(p):
     p.add_argument("--redo", action = "store_true", help = "Mark as Needs Redo")
 
 
-def _add_solve_parser(sub):
+def _add_solve_parser(sub: Any) -> None:
 
     '''
     The solve subcommand.
@@ -80,7 +81,7 @@ def _add_solve_parser(sub):
     p.set_defaults(func = solve_problem)
 
 
-def _add_review_parser(sub):
+def _add_review_parser(sub: Any) -> None:
 
     '''
     The review subcommand.
@@ -97,7 +98,7 @@ def _add_review_parser(sub):
     p.set_defaults(func = review_problem)
 
 
-def _add_due_parser(sub):
+def _add_due_parser(sub: Any) -> None:
 
     '''
     The due subcommand.
@@ -113,7 +114,7 @@ def _add_due_parser(sub):
     p.set_defaults(func = list_due)
 
 
-def _add_next_parser(sub):
+def _add_next_parser(sub: Any) -> None:
 
     '''
     The next subcommand.
@@ -132,7 +133,7 @@ def _add_next_parser(sub):
     p.set_defaults(func=suggest_next)
 
 
-def build_parser():
+def build_parser() -> argparse.ArgumentParser:
 
     '''
     Command-line parser with one subcommand per tracker command; each sets func to the function to call.

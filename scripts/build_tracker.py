@@ -3,7 +3,7 @@ from utils.paths import TRACKER_PATH
 import argparse
 
 
-def build_parser():
+def build_parser() -> argparse.ArgumentParser:
 
     '''
     Command-line parser of the build modes.
@@ -23,7 +23,7 @@ def build_parser():
     return parser
 
 
-def main():
+def main() -> None:
 
     '''
     Parse the command line and run the chosen build mode.

@@ -1,11 +1,14 @@
+from __future__ import annotations
+
 from utils.paths import REPO, REQUIREMENTS_PATH, SCRIPTS_DIR, TRACKER_PATH, VENV, VENV_PYTHON
+from pathlib import Path
 import subprocess
 import argparse
 import venv
 import sys
 
 
-def build_parser():
+def build_parser() -> argparse.ArgumentParser:
 
     '''
     Command-line parser of the setup (it takes no options).
@@ -21,7 +24,7 @@ def build_parser():
                                                  "it only uses the standard library (openpyxl is not installed yet).")
 
 
-def _check_python():
+def _check_python() -> None:
 
     '''
     Stop when the interpreter is older than Python 3.9.
@@ -31,7 +34,7 @@ def _check_python():
         raise SystemExit("Python 3.9 or newer is required.")
     
 
-def _ensure_venv():
+def _ensure_venv() -> None:
 
     '''
     Create the virtual environment unless it already exists.
@@ -45,7 +48,7 @@ def _ensure_venv():
         venv.create(VENV, with_pip = True)
 
 
-def _run(*cmd):
+def _run(*cmd: str | Path) -> None:
 
     '''
     Run a command from the repository root, stopping the setup if it fails.
@@ -60,7 +63,7 @@ def _run(*cmd):
         raise SystemExit(f"Setup stopped: '{' '.join(str(c) for c in cmd)}' failed.")
 
 
-def _install_requirements():
+def _install_requirements() -> None:
 
     '''
     Install requirements.txt into the virtual environment.
@@ -70,7 +73,7 @@ def _install_requirements():
     _run(VENV_PYTHON, "-m", "pip", "install", "--quiet", "--disable-pip-version-check", "-r", REQUIREMENTS_PATH)
 
 
-def _ensure_tracker():
+def _ensure_tracker() -> None:
 
     '''
     Build the tracker with the virtual environment's Python, unless it already exists.
@@ -84,7 +87,7 @@ def _ensure_tracker():
         _run(VENV_PYTHON, SCRIPTS_DIR / "build_tracker.py")
 
 
-def main():
+def main() -> None:
 
     '''
     Run every setup step.
