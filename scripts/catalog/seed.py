@@ -2,8 +2,7 @@ from catalog.study_lists import BLIND_75, EXTRA_PATTERNS, GRIND_75, NEETCODE_150
 from catalog.patterns import pattern_from_topics
 from catalog.problem_row import new_problem_row
 
-from leetcode.companies import company_data, company_top
-from leetcode.api import all_problems, fetch_question
+from leetcode import all_problems, company_data, company_top, fetch_question
 
 from typing import Any, NamedTuple
 
