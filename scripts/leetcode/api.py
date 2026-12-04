@@ -1,5 +1,5 @@
+from utils import get_text, post_json
 from typing import Any
-from utils.http import get_text, post_json
 import json
 
 
