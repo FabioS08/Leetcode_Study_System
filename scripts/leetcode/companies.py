@@ -1,6 +1,6 @@
 from leetcode.slugs import slug_from_link
 from leetcode.api import HEADERS
-from utils.http import get_text
+from utils import get_text
 import urllib.parse
 import csv
 import io
