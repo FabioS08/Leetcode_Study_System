@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from utils.paths import REPO, REQUIREMENTS_PATH, SCRIPTS_DIR, TRACKER_PATH, VENV, VENV_PYTHON
+from utils import REPO, REQUIREMENTS_PATH, SCRIPTS_DIR, TRACKER_PATH, VENV, VENV_PYTHON
 from pathlib import Path
 import subprocess
 import argparse

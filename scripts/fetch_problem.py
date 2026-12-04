@@ -1,6 +1,5 @@
-from leetcode.api import fetch_question
-from leetcode.slugs import resolve_slug
-from utils.console import write_utf8
+from leetcode import fetch_question, resolve_slug
+from utils import write_utf8
 import argparse
 import json
 

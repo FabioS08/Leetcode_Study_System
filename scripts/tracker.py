@@ -1,6 +1,6 @@
-from workbook.layout import COMPANY_KEYS, DIFFICULTIES, HOW_SOLVED, IN_PROGRESS
+from workbook import COMPANY_KEYS, DIFFICULTIES, HOW_SOLVED, IN_PROGRESS
 from commands import add_problem, generate_readme, list_due, review_problem, solve_problem, suggest_next
-from utils.console import configure_stdout
+from utils import configure_stdout
 from typing import Any
 import argparse
 
