@@ -1,7 +1,7 @@
 import sys
 
 
-def configure_stdout():
+def configure_stdout() -> None:
 
     '''
     Switch stdout to UTF-8, so titles and emoji print on any Windows console.
@@ -11,7 +11,7 @@ def configure_stdout():
         sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
 
 
-def write_utf8(text: str):
+def write_utf8(text: str) -> None:
     
     '''
     Write text to stdout as raw UTF-8 bytes, followed by a newline.

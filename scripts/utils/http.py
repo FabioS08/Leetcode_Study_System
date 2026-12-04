@@ -30,7 +30,7 @@ def get_text(url: str, headers: dict[str, str], timeout: float = 60) -> str:
         return resp.read().decode("utf-8")
 
 
-def post_json(url: str, payload: dict, headers: dict[str, str], timeout: float = 30) -> dict | list:
+def post_json(url: str, payload: dict, headers: dict[str, str], timeout: float = 30) -> dict:
 
     '''
     POST a JSON payload and decode the JSON response.
@@ -51,8 +51,8 @@ def post_json(url: str, payload: dict, headers: dict[str, str], timeout: float =
 
     Returns
     -------
-     response:dict|list
-      The decoded JSON response.
+     response:dict
+      The decoded JSON response (a JSON object).
     '''
     
     body = json.dumps(payload).encode("utf-8")
