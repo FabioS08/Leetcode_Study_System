@@ -1,4 +1,4 @@
-from commands.build import build_tracker, rebuild_views, refresh_companies
+from commands import build_tracker, rebuild_views, refresh_companies
 from utils.paths import TRACKER_PATH
 import argparse
 
