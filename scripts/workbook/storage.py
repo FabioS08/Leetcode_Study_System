@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook.layout import DROPDOWN_FIRST_ROW, DROPDOWNS, PROBLEMS, SETTINGS, column_range
 from workbook.blocks import Dropdown
 
