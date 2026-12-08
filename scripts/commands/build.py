@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook import COL, COMPANY_KEYS, PROBLEMS, iter_rows, last_row, open_tracker, resize_table, save_tracker, write_row
 from catalog import SeedData, companies_by_slug, company_extra_rows, download_seed_data, list_names, seed_problems
 from sheets import build_dashboard, build_guide, build_log, build_problems, build_settings, style_data_sheets

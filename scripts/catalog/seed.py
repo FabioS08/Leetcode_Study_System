@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from catalog.study_lists import BLIND_75, EXTRA_PATTERNS, GRIND_75, NEETCODE_150, PATTERNS
 from catalog.patterns import pattern_from_topics
 from catalog.problem_row import new_problem_row

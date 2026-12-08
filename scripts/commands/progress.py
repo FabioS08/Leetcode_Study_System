@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook import COL, COMPANY_KEYS, IN_PROGRESS, LOG_REVIEW, LOG_SOLVE, NEEDS_REDO, PROBLEMS, SOLVED, append_log,   \
                       append_note, clear_cell, find_row, is_unstarted, last_row, open_tracker, read_row, resize_table,  \
                       ReviewSchedule, save_tracker, set_cell, write_row

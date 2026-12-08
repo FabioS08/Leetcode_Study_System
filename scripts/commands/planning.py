@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook import FLAG_YES, NEEDS_REDO, PROBLEMS, is_unstarted, iter_rows, open_tracker, priority, ReviewSchedule
 from typing import Any
 import datetime as dt

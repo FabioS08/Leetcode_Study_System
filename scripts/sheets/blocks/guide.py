@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook import BLUE, FONT, MONO_FONT, NAVY, TINT
 
 from openpyxl.worksheet.worksheet import Worksheet

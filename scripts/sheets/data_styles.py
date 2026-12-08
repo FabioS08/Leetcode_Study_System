@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook import BLUE, BOX, COL, COLUMNS, COMPANY_KEYS, DASHBOARD, DEFAULT_INTERVAL_ROW, DROPDOWN_FIRST_ROW,                    \
                       DROPDOWNS, FONT, GREEN, GREY, GUIDE, HEADER_COLOR, INTERVAL_ROWS, LEVEL_COLORS, LOG, LOG_COLUMNS,             \
                       MAX_ROW, NAVY, ORANGE, PROBLEMS, PURPLE, SETTINGS, SETTINGS_HEADER_ROW, TEAL, TINT, cf_fill,                  \

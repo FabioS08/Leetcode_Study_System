@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from leetcode.api import all_problems, fetch_question
 import re
 

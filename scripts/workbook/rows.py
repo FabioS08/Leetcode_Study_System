@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from workbook.layout import COL, COLUMNS, LAST_COL, NOT_STARTED, TABLE_NAME
 from workbook.styles import DATE_FMT, FONT, GRID
 from workbook.formulas import problem_formulas

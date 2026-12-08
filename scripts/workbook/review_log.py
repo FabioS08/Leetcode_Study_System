@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl.styles import Alignment, Font
 from openpyxl import Workbook
