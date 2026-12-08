@@ -20,6 +20,7 @@ elsewhere. `python` in the commands below and in the skills means that interpret
 | User says | Command |
 | --- | --- |
 | "Set up the repo" | `python scripts/setup.py` (system Python: creates `.venv`, installs requirements, builds the tracker if missing) |
+| "Set up the repo fresh" | Ask the user to confirm first (**wipes `Solved Problems/` and tracker progress**); only after explicit confirmation, run `python scripts/setup.py --fresh --yes` |
 | "I solved 42 in 25 min, confidence 4, trick was two pointers" | `python scripts/tracker.py solve 42 --time 25 --confidence 4 --insight "..."` (+ `--how`, `--tc`, `--sc`, `--notes`) |
 | "I reviewed 42, confidence 5" | `python scripts/tracker.py review 42 --confidence 5` (`--redo` if they failed it) |
 | "What should I review?" | `python scripts/tracker.py due` |

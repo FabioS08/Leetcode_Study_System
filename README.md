@@ -63,7 +63,8 @@ Open the repository in Claude Code: [CLAUDE.md](./CLAUDE.md) and the skills in [
 
 | Goal | What to type |
 | :--- | :--- |
-| Set up the repository (once) | *"Set up the repo"* |
+| Set up the repository (once, keeps existing progress) | *"Set up the repo"* |
+| Set up a clean repository (empties `Solved Problems/` and resets tracker) | *"Set up the repo fresh"* |
 | Start a problem | `/new-problem 42` (an ID, URL, slug or title) |
 | Get unstuck | `/hint 42 <your idea, or where you are stuck>` |
 | Log a solve | *"I solved 42 on my own in 25 min, O(n) time, O(1) space, confidence 4, the trick was two pointers"* |
@@ -86,7 +87,8 @@ Run the commands from the repository root, with Python 3.9 or newer.
 0. **Set up the repository** (once)
 
     ```bash
-    python scripts/setup.py
+    python scripts/setup.py            # keeps any existing Solved Problems/ and tracker progress
+    python scripts/setup.py --fresh    # clean start: empties Solved Problems/, rebuilds a blank tracker and updates README.md
     ```
 
     Then activate the environment in every new terminal:
