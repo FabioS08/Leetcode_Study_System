@@ -63,7 +63,7 @@ Open the repository in Claude Code: [CLAUDE.md](./CLAUDE.md) and the skills in [
 
 | Goal | What to type |
 | :--- | :--- |
-| Set up the repository (once, keeps existing progress) | *"Set up the repo"* |
+| Set up the repository (keeps existing `Solved Problems/` and progress) | *"Set up the repo"* |
 | Set up a clean repository (empties `Solved Problems/` and resets tracker) | *"Set up the repo fresh"* |
 | Start a problem | `/new-problem 42` (an ID, URL, slug or title) |
 | Get unstuck | `/hint 42 <your idea, or where you are stuck>` |
