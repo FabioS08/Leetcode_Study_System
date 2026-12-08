@@ -24,7 +24,7 @@ def setup_page(ws: Worksheet, cols: str, width: float) -> None:
 
     cols : str
         The content columns, e.g. "BCDEFG" (column A is the left margin).
-    
+
     width : float
         The width of each content column.
 
@@ -32,13 +32,13 @@ def setup_page(ws: Worksheet, cols: str, width: float) -> None:
     -------
     None
     '''
-    
+
     ws.sheet_view.showGridLines = False
     ws.column_dimensions["A"].width = MARGIN_WIDTH
-    
+
     for col in cols:
         ws.column_dimensions[col].width = width
-    
+
     ws.column_dimensions[get_column_letter(column_index_from_string(cols[-1]) + 1)].width = MARGIN_WIDTH
     ws.page_setup.orientation = "landscape"
     ws.page_setup.fitToWidth = 1
@@ -60,7 +60,7 @@ class Canvas:
 
         cols : str
             The content columns, e.g. "BCDEFG".
-        
+
         gap_height : float
             Default height of the empty rows added by gap().
 
@@ -68,7 +68,7 @@ class Canvas:
         -------
         None
         '''
-        
+
         self.ws = ws
         self.cols = cols
         self.gap_height = gap_height
@@ -84,7 +84,7 @@ class Canvas:
         ----------
         first : str
             The first column.
-        
+
         last : str
             The last column.
 
@@ -93,12 +93,12 @@ class Canvas:
         str
             The column letters.
         '''
-        
+
         return self.cols[self.cols.index(first):self.cols.index(last) + 1]
 
 
     def write(self, first: str, last: str, row: int, value: Any, font: Font, alignment: Alignment, fill_color: str | None = None, border: bool = False, fmt: str | None = None) -> Cell:
-        
+
         '''
         Merge first..last on a row and write a styled value in it.
 
@@ -106,28 +106,28 @@ class Canvas:
         ----------
         first : str
             The first column.
-        
+
         last : str
             The last column (merged with first when different).
-        
+
         row : int
             The row.
-        
+
         value : object
             The value or formula.
-        
+
         font : Font
             The font.
-        
+
         alignment : Alignment
             The alignment.
-        
+
         fill_color : str or None
             Background colour of every merged cell.
-        
+
         border : bool
             Whether to box every merged cell.
-        
+
         fmt : str or None
             Number format.
 
@@ -139,28 +139,28 @@ class Canvas:
 
         if first != last:
             self.ws.merge_cells(f"{first}{row}:{last}{row}")
-        
+
         cell = self.ws[f"{first}{row}"]
         cell.value = value
         cell.font = font
         cell.alignment = alignment
-        
+
         if fmt:
             cell.number_format = fmt
-        
+
         for col in self.span(first, last):
-        
+
             if fill_color:
                 self.ws[f"{col}{row}"].fill = fill(fill_color)
-        
+
             if border:
                 self.ws[f"{col}{row}"].border = BOX
-        
+
         return cell
 
 
     def underline(self, first: str, last: str, row: int, color: str) -> None:
-       
+
         '''
         Draw a medium bottom border under first..last.
 
@@ -168,13 +168,13 @@ class Canvas:
         ----------
         first : str
             The first column.
-       
+
         last : str
             The last column.
-       
-         row : int
+
+        row : int
             The row.
-        
+
         color : str
             The border colour.
 
@@ -182,13 +182,13 @@ class Canvas:
         -------
         None
         '''
-        
+
         for col in self.span(first, last):
             self.ws[f"{col}{row}"].border = Border(bottom=Side(style="medium", color=color))
 
 
     def height(self, row: int, h: float) -> None:
-        
+
         '''
         Set a row height.
 
@@ -197,7 +197,7 @@ class Canvas:
         row : int
             The row.
 
-                    h : float
+        h : float
             The height in points.
 
         Returns
@@ -222,6 +222,6 @@ class Canvas:
         -------
         None
         '''
-       
+
         self.height(self.row, h or self.gap_height)
         self.row += 1

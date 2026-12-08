@@ -1,5 +1,5 @@
 from openpyxl.utils import get_column_letter
-from typing import NamedTuple
+from workbook.blocks import Dropdown
 
 
 GUIDE = "Guide"
@@ -65,32 +65,6 @@ DEFAULT_INTERVAL_ROW = 11
 INTERVALS_REF = f"{SETTINGS}!$A${INTERVAL_ROWS[0]}:$B${INTERVAL_ROWS[-1]}"
 DEFAULT_INTERVAL_REF = f"{SETTINGS}!$B${DEFAULT_INTERVAL_ROW}"
 DROPDOWN_FIRST_ROW = 5
-
-
-class Dropdown(NamedTuple):
-
-    '''
-    A Problems column whose values come from a list in the Settings sheet.
-
-    Parameters
-    ----------
-    name : str
-        The workbook defined name pointing at the list.
-    
-    column : str
-        The Settings column holding the list (header in SETTINGS_HEADER_ROW, values from DROPDOWN_FIRST_ROW).
-    
-    header : str
-        The list's header in Settings.
-    
-    key : str
-        The Problems column key the dropdown applies to.
-    '''
-    
-    name: str
-    column: str
-    header: str
-    key: str
 
 
 DROPDOWNS = [

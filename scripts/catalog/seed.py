@@ -1,41 +1,16 @@
 from catalog.study_lists import BLIND_75, EXTRA_PATTERNS, GRIND_75, NEETCODE_150, PATTERNS
 from catalog.patterns import pattern_from_topics
 from catalog.problem_row import new_problem_row
+from catalog.blocks import SeedData
 
 from leetcode import all_problems, company_data, company_top, fetch_question
 
-from typing import Any, NamedTuple
+from typing import Any
 
 
 COMPANY_TOP_N = 40  # The most frequent problems (last 6 months) added per company on top of the study lists
 NEETCODE_150_SLUGS = {slug for slugs in NEETCODE_150.values() for slug in slugs}
 STUDY_LISTS = (("Blind 75", BLIND_75), ("Grind 75", GRIND_75), ("NeetCode 150", NEETCODE_150_SLUGS))
-
-
-class SeedData(NamedTuple):
-
-    '''
-    Everything downloaded to seed the tracker.
-
-    Parameters
-    ----------
-    problems : dict
-        {slug: {id, title, slug, difficulty, paid_only}} for every LeetCode problem.
-    
-    freq : dict
-        {slug: {company: frequency}}.
-    
-    topics : dict
-        {slug: [topics]} from the company dataset.
-    
-    top : dict
-        {company: [slug, ...]}, each company's most asked problems.
-    '''
-    
-    problems: dict[str, dict[str, Any]]
-    freq: dict[str, dict[str, float]]
-    topics: dict[str, list[str]]
-    top: dict[str, list[str]]
 
 
 def download_seed_data(companies: list[str]) -> SeedData:

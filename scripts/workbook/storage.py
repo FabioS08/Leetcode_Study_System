@@ -1,9 +1,13 @@
-from workbook.layout import DROPDOWN_FIRST_ROW, DROPDOWNS, PROBLEMS, SETTINGS, Dropdown, column_range
+from workbook.layout import DROPDOWN_FIRST_ROW, DROPDOWNS, PROBLEMS, SETTINGS, column_range
+from workbook.blocks import Dropdown
+
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.workbook.defined_name import DefinedName
 from openpyxl.worksheet.worksheet import Worksheet
 from openpyxl import Workbook, load_workbook
+
 from utils import TRACKER_PATH
+
 from pathlib import Path
 
 
