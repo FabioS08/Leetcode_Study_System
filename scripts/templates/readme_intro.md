@@ -31,3 +31,5 @@ This repository is more than a collection of solutions: it is a complete **syste
 - **🎯 Smart planning**: a CLI suggests what to solve next, filtered by company, pattern or difficulty.
 
 - **🤖 Claude Code integration**: I scaffold problems, log results and get hints (never solutions) with plain requests or slash commands. See [How To Use](#-how-to-use).
+
+- **🙏 Credits**: the company frequencies and tags in the tracker come from the public [liquidslr/leetcode-company-wise-problems](https://github.com/liquidslr/leetcode-company-wise-problems) dataset. The problem statements belong to [LeetCode](https://leetcode.com/) and are reproduced here for personal study only.
